@@ -18,7 +18,11 @@
     ],
     "m_Keywords": [],
     "m_Dropdowns": [],
-    "m_CategoryData": [],
+    "m_CategoryData": [
+        {
+            "m_Id": "8592991b00424459aea1ae5093bbd191"
+        }
+    ],
     "m_Nodes": [
         {
             "m_Id": "29bda63cdaaf4511b805aeb92202474a"
@@ -1181,6 +1185,27 @@
         "w": 0.0
     },
     "m_Labels": []
+}
+
+{
+    "m_SGVersion": 0,
+    "m_Type": "UnityEditor.ShaderGraph.CategoryData",
+    "m_ObjectId": "8592991b00424459aea1ae5093bbd191",
+    "m_Name": "",
+    "m_ChildObjectList": [
+        {
+            "m_Id": "344ff9ee6d6e42d3808b48c6d41a845c"
+        },
+        {
+            "m_Id": "97b0277a1fa145b0b29127400f383de0"
+        },
+        {
+            "m_Id": "6e0b1c44c9084ca7a51be31168bbbb29"
+        },
+        {
+            "m_Id": "b70d3b0fe69d48d1816649dd1c374329"
+        }
+    ]
 }
 
 {
